@@ -1,0 +1,6 @@
+order_id,product,category,region,sales_amount,discount,profit
+101,Laptop,Electronics,East,1200,100,200
+102,Chair,Furniture,West,300,NaN,50
+103,Smartphone,Electronics,North,800,50,150
+104,Desk,Furniture,South,450,0,-20
+105,Headphones,Electronics,East,150,10,30
